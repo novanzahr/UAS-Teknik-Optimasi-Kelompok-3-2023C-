@@ -33,6 +33,7 @@ Melalui kajian ini, dilakukan analisis terhadap model optimasi transportasi untu
 **Jurnal:** Open International Journal of Informatics, Volume 10, Nomor 1, halaman 1–12.
 
 **Link Artikel:** https://oiji.utm.my/index.php/oiji/article/view/171
+                 
                   https://drive.google.com/file/d/1I-_1ifyPD4CNr1if9fLeBuTJ6Dq14x-m/view?usp=sharing 
 
 ## ⚙️ Metode yang Digunakan
